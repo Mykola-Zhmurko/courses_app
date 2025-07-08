@@ -20,7 +20,7 @@ router.post('/', auth, async (req, res)=>{
         }
 
         if(req.file){
-            toChange.avatarUrl = req.file.path
+            toChange.avatarUrl = req.file.path || '/images/image.png'
         }
         Object.assign(user, toChange)
         await user.save()

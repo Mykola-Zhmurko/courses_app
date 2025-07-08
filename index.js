@@ -58,8 +58,8 @@ app.use(session({
   store: store,
   cookie: { maxAge: 1000 * 60 * 60 * 24 },
 }))
-app.use(fileMiddleware.single('avatar'))
 app.use(csrf());
+app.use(fileMiddleware.single('avatar'))
 app.use(flash());
 app.use(helmet());
 app.use(compression());
