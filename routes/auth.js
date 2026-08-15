@@ -40,11 +40,11 @@ router.post("/login", async(req, res)=>{
                     res.redirect("/")
                 })
             }else{
-                req.flash('loginError', 'Incorrect password')   
+                req.flash('loginError', req.i18n.error_password_incorrect)   
                 res.redirect("/auth/login")
             }
         }else{
-            req.flash('loginError', 'User with this email does not exist') 
+            req.flash('loginError', req.i18n.error_user_not_found) 
             res.redirect("/auth/login")
         }
     }catch(e){

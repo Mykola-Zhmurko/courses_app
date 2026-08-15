@@ -12,7 +12,7 @@ router.get("/", auth, async(req,res)=>{
 
         res.render("orders",{
             isOrder: true,
-            title: "Orders",
+            title: req.i18n.page_title_orders,
             orders: orders.map(o =>{
                 return  {
                     ...o._doc,

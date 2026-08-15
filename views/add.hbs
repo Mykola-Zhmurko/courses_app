@@ -1,4 +1,4 @@
-<h1 class="title">Add a New Course</h1>
+<h1 class="title">{{i18n.add_page_title}}</h1>
 
 {{#if error}}
     <p class="alert">{{error}}</p>
@@ -6,30 +6,30 @@
 
 <form action="/add" method="post">
     <div class="field">
-        <label class="label" for="title">Course Name</label>
+        <label class="label" for="title">{{i18n.add_form_title}}</label>
         <div class="control">
             <input id="title" name="title" type="text" class="input" required value="{{data.title}}">
         </div>
-        <p class="help is-danger">Enter the name</p>
+        <p class="help is-danger">{{i18n.add_help_title}}</p>
     </div>
 
     <div class="field">
-        <label class="label" for="price">Course Price</label>
+        <label class="label" for="price">{{i18n.add_form_price}}</label>
         <div class="control">
             <input id="price" name="price" type="number" class="input" required min="1" value="{{data.price}}">
         </div>
-        <p class="help is-danger">Enter the price</p>
+        <p class="help is-danger">{{i18n.add_help_price}}</p>
     </div>
 
     <div class="field">
-        <label class="label" for="img">Image URL</label>
+        <label class="label" for="img">{{i18n.add_form_img}}</label>
         <div class="control">
             <input id="img" name="img" type="text" class="input" required value="{{data.img}}">
         </div>
-        <p class="help is-danger">Enter the image URL</p>
+        <p class="help is-danger">{{i18n.add_help_img}}</p>
     </div>
 
     <input type="hidden" name="_csrf" value="{{csrf}}">
 
-    <button type="submit" class="button is-primary">Add the Course</button>
+    <button type="submit" class="button is-primary">{{i18n.add_btn}}</button>
 </form>

@@ -1,4 +1,4 @@
-<nav class="navbar is-primary" role="navigation" aria-label="main navigation">
+<nav class="navbar is-primary" role="navigation" aria-label="main navigation" style="position: sticky; top: 0; z-index: 1000">
   <div class="navbar-brand">
     <a href="/" class="navbar-item ">Courses App</a>
 
@@ -11,18 +11,27 @@
 
   <div id="navbarBasic" class="navbar-menu">
     <div class="navbar-end">
-
-      <a href="/" class="navbar-item {{#if isHome}}is-active{{/if}}">Home page</a>
-      <a href="/courses" class="navbar-item {{#if isCourses}}is-active{{/if}}">Courses</a>
+      <select name="lang" id="lang-select">
+        <option class="option" value="en" selected>English</option>
+        <option class="option" value="ua">Українська</option>
+        <option class="option" value="de">Deutsch</option>
+        <option class="option" value="ru">Русский</option>
+      </select>
+      <button id="theme-toggle" class="button" style="background: transparent; border: none; color: black">
+        <span id="theme-icon">🌙</span>
+        <span>{{i18n.navbar_theme_toggle}}</span>
+      </button>
+      <a href="/" class="navbar-item {{#if isHome}}is-active{{/if}}">{{i18n.navbar_home}}</a>
+      <a href="/courses" class="navbar-item {{#if isCourses}}is-active{{/if}}">{{i18n.navbar_courses}}</a>
 
       {{#if isAuth}}
-        <a href="/add" class="navbar-item {{#if isAdd}}is-active{{/if}}">Add courses</a>
-        <a href="/profile" class="navbar-item {{#if isProfile}}is-active{{/if}}">Profile</a>
-        <a href="/card" class="navbar-item {{#if isCard}}is-active{{/if}}">In the cart</a>
-        <a href="/orders" class="navbar-item {{#if isOrder}}is-active{{/if}}">Orders</a>
-        <a href="/auth/logout" class="navbar-item">Logout</a>
+        <a href="/add" class="navbar-item {{#if isAdd}}is-active{{/if}}">{{i18n.navbar_add}}</a>
+        <a href="/profile" class="navbar-item {{#if isProfile}}is-active{{/if}}">{{i18n.navbar_profile}}</a>
+        <a href="/card" class="navbar-item {{#if isCard}}is-active{{/if}}">{{i18n.navbar_cart}}</a>
+        <a href="/orders" class="navbar-item {{#if isOrder}}is-active{{/if}}">{{i18n.navbar_orders}}</a>
+        <a href="/auth/logout" class="navbar-item">{{i18n.navbar_logout}}</a>
       {{else}}
-        <a href="/auth/login" class="navbar-item {{#if isLogin}}is-active{{/if}}">Log in</a>
+        <a href="/auth/login" class="navbar-item {{#if isLogin}}is-active{{/if}}">{{i18n.navbar_login}}</a>
       {{/if}}
 
     </div>

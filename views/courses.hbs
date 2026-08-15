@@ -1,11 +1,11 @@
 <section class="section">
   <div class="container">
-    <h1 class="title has-text-centered">Courses</h1>
+    <h1 class="title has-text-centered">{{i18n.courses_page_title}}</h1>
 
     {{#if courses.length}}
       <div class="is-flex is-flex-direction-column is-align-items-center">
         {{#each courses}}
-          <div class="card mb-5" style="max-width: 500px; width: 100%;"> 
+          <div class="card mb-5" style="max-width: 500px; width: 100%;">
             <div class="card-image">
               <figure class="image is-16by9">
                 <img src="{{img}}" alt="{{title}}">
@@ -18,18 +18,18 @@
             </div>
 
             <footer class="card-footer">
-              <a href="/courses/{{id}}" target="_blank" class="card-footer-item">Open the course</a>
+              <a href="/courses/{{id}}" target="_blank" class="card-footer-item">{{@root.i18n.course_open}}</a>
 
               {{#if @root.isAuth}}
 
                 {{#ifeq userId._id @root.userId}}
-                <a href="/courses/{{id}}/edit?allow=true" class="card-footer-item">Edit</a>
+                <a href="/courses/{{id}}/edit?allow=true" class="card-footer-item">{{@root.i18n.course_edit}}</a>
                 {{/ifeq}}
 
                 <form action="/card/add" method="POST" class="card-footer-item">
                   <input type="hidden" name="_csrf" value="{{@root.csrf}}">
                   <input type="hidden" name="id" value="{{id}}">
-                  <button type="submit" class="button is-primary">Buy</button>
+                  <button type="submit" class="button is-primary">{{@root.i18n.course_buy}}</button>
                 </form>
               {{/if}}
             </footer>
@@ -37,7 +37,7 @@
         {{/each}}
       </div>
     {{else}}
-      <p class="has-text-centered">There are no courses here yet</p>
+      <p class="has-text-centered">{{i18n.courses_empty}}</p>
     {{/if}}
   </div>
 </section>

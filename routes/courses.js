@@ -11,9 +11,9 @@ function isOwner(course, req) {
 
 router.get("/", async (req, res) => {
   try{
-    const courses = await Course.find(); 
+    const courses = await Course.find();
     res.render("courses", {
-    title: "Courses",
+    title: req.i18n.courses_page_title,
     isCourses: true,
     userId: req.user ? req.user._id.toString() : null,
     courses,
@@ -24,7 +24,7 @@ router.get("/", async (req, res) => {
 });
 
 
-router.get("/:id/edit", auth, async (req, res) => { 
+router.get("/:id/edit", auth, async (req, res) => {
   if (!req.query.allow) {
     return res.redirect("/"); 
   }

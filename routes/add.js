@@ -7,7 +7,7 @@ const router = Router();
 
 router.get("/", auth, (req, res) => {
   res.render("add", {
-    title: "Add course",
+    title: req.i18n.page_title_add,
     isAdd: true,
   });
 });

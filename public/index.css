@@ -1,89 +1,101 @@
-/* Home page title*/
+html {
+    scroll-behavior: smooth;
+}
+
 .hero-body {
     background-size: cover;
     color: white;
-  }
-  .card-image img {
+}
+
+.card-image img {
     max-height: 200px;
     object-fit: cover;
-  }
-  .section {
+}
+
+.section {
     padding: 5rem 0;
-  }
-  .cta-button {
+}
+
+.cta-button {
     background-color: #00aaff;
     color: white;
     font-size: 1.25rem;
     padding: 1rem 2rem;
     border-radius: 50px;
     transition: background-color 0.3s ease;
-  }
-  .cta-button:hover {
+}
+
+.cta-button:hover {
     background-color: #007b8b;
 }
 
 
+.shadow {
+    box-shadow: 0px 3px 16px 1px black;
+}
 
-.nav-wrapper{
+
+.nav-wrapper {
     padding: 0 2rem;
 }
 
 nav {
     background-color: black;
 }
-.div{
+
+.div {
     text-align: center;
 }
 
-.course{
+.course {
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.course h1{
+.course h1 {
     margin-bottom: 2rem;
 }
 
-.course img{
+.course img {
     min-width: 600px;
     height: auto;
 }
 
-.course .price.big{
+.course .price.big {
     font-size: 2.5rem;
 }
 
-img{
+img {
     max-width: 492px;
     max-height: 280px;
 }
 
-.card-action.actions{
+.card-action.actions {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.course-form{
+.course-form {
     margin-bottom: 2rem;
 }
 
-.auth{
+.auth {
     padding-top: 1rem;
 }
 
-.bottom{
-        display: flex;
-        flex-direction: column; 
-        align-items: center; 
-        justify-content: center;
-        text-align: center;
-        margin-top: 12rem; 
+.bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 12rem;
 }
 
-.alert{
+.alert {
     padding: .5rem 1rem;
     border-radius: 10px;
     text-align: center;
@@ -94,16 +106,16 @@ img{
 
 .card-image img {
     transition: opacity 0.3s ease;
-    width: 100%; 
+    width: 100%;
 }
 
 .button {
-    width: 100%;  
-    padding: 12px 0; 
-    font-size: 16px; 
+    width: 100%;
+    padding: 12px 0;
+    font-size: 16px;
 }
 
-.avatar{
+.avatar {
     min-width: 300px;
     height: auto;
     margin-left: 190px;
@@ -112,8 +124,91 @@ img{
     box-shadow: 0px 10px 16px 10px rgba(0, 0, 0, 0.4);
 }
 
-.proh{
+.prof {
     margin-left: 250px;
     margin-top: 50px;
     font-size: 40px;
+}
+
+
+/* Alles was weiter geschrieben ist, ist von der KI */
+#cookie-dialog {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    left: auto;
+    /* entfernt die automatische Positionierung(die Eigenschaft left ist wichtiger als right und deswegen zuesrt müssen wir left auf auto setzen, um die Positionierung auf der rechten Seite zu positionieren) */
+    width: 400px;
+    height: 250px;
+    margin: 0;
+    padding: 1.5rem;
+    border: 1px solid black;
+    border-radius: 6px;
+    background: white;
+    z-index: 9999;
+    box-shadow: 0 0.5em 1em -0.125em rgba(10, 10, 10, 0.1), 0 0px 0 1px rgba(10, 10, 10, 0.02);
+}
+
+#cookie-dialog[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+
+#cookie-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+    pointer-events: all;
+}
+
+[data-theme="dark"] #cookie-dialog {
+    background: #242424;
+    color: #ededed;
+    box-shadow: 0 0.5em 1em -0.125em rgba(255, 255, 255, 0.1), 0 0px 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.dialog-text {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+#cookie-dialog .actions {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+#cookie-dialog button {
+    width: 120px;
+}
+
+#lang-select {
+    background-color: transparent;
+    border: none;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 1rem;
+    padding: 0.5rem;
+}
+
+#lang-select:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+#lang-select option {
+    background-color: white;
+    color: black;
 }

@@ -3,9 +3,9 @@ const auth = require('../middleware/auth')
 const User = require('../models/user')
 const router = Router()
 
-router.get('/', async (req, res)=>{
+router.get('/', auth ,async (req, res)=>{
     res.render('profile',{
-        title: 'Profile',
+        title: req.i18n.page_title_profile,
         isProfile: true,
         user: req.user.toObject()
     })
@@ -20,7 +20,7 @@ router.post('/', auth, async (req, res)=>{
         }
 
         if(req.file){
-            toChange.avatarUrl = req.file.path || '/images/image.png'
+            toChange.avatarUrl = req.file.path
         }
         Object.assign(user, toChange)
         await user.save()

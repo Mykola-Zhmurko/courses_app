@@ -1,4 +1,4 @@
-<h1 class="proh">PROFILE</h1>
+<h1 class="prof">{{i18n.profile_title}}</h1>
 
 <div class="columns">
   <div class="column is-half">
@@ -9,38 +9,38 @@
         alt="avatar-{{user.name}}"
       >
       {{else}}
-    <p class="has-text-grey">No image yet</p>
+    <img class="avatar" src="/images/image.png" alt="no image available">
     {{/if}}
   </div>
     
   <div class="column is-half">
     <form action="/profile" method="POST" enctype="multipart/form-data">
-      <p>Your email: <strong>{{user.email}}</strong></p>
+      <p>{{i18n.profile_email}} <strong>{{user.email}}</strong></p>
 
       <div class="field">
-        <label class="label" for="name">Your name:</label>
+        <label class="label" for="name">{{i18n.profile_name}}</label>
         <div class="control">
           <input id="name" name="name" class="input" type="text" required value="{{user.name}}">
         </div>
-        <p class="help is-danger">The name can't be empty</p>   
+        <p class="help is-danger">{{i18n.profile_error_name}}</p>   
       </div>
 
         <div class="file">
-        <label class="file-label">
-            <input class="file-input" type="file" name="avatar"/>
-            <span class="file-cta">
-            <span class="file-icon">
-                <i class="fas fa-upload"></i>   
-            </span>
-            <span class="file-label"> Choose a file… </span>
-            </span>
-        </label>
+          <label class="file-label">
+              <input class="file-input" type="file" name="avatar"/>
+              <span class="file-cta">
+              <span class="file-icon">
+                  <i class="fas fa-upload"></i>   
+              </span>
+              <span class="file-label"> {{i18n.profile_avatar}} </span>
+              </span>
+          </label>
         </div>
 
       <input type="hidden" name="_csrf" value="{{csrf}}">
 
       <div class="control">
-        <button type="submit" class="button is-primary">Change</button>
+        <button type="submit" class="button is-primary">{{i18n.profile_btn_change}}</button>
       </div>
     </form>
   </div>

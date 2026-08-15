@@ -1,4 +1,4 @@
-<h1 class="title">My Orders</h1>
+<h1 class="title">{{i18n.orders_title}}</h1>
 {{#if orders.length}}
     {{#each orders}}
     <div class="columns">
@@ -6,7 +6,7 @@
             <div class="card">
                 <div class="card-content">
                     <span class="card-title">
-                        Order: <small>{{_id}}</small>
+                        {{@root.i18n.orders_id}} <small>{{_id}}</small>
                     </span>
                     <p class="date">{{date}}</p>
                     <p><em>{{user.name}}</em>({{user.userId.email}})</p>
@@ -20,7 +20,7 @@
                     </ol>
                     <hr>
 
-                    <p>The price: <span class="price">{{price}}</span></p>
+                    <p>{{@root.i18n.orders_price}} <span class="price">{{price}}</span></p>
                 </div>
             </div>
         </div>
@@ -28,7 +28,7 @@
     {{/each}}    
 {{else}}
     <div class="has-text-centered">
-        <h4>No orders yet</h4>
-        <a href="/courses" class="button is-primary">Go to Courses</a>
+        <h4>{{i18n.orders_empty}}</h4>
+        <a href="/courses" class="button is-primary">{{i18n.orders_btn_courses}}</a>
     </div>
 {{/if}}
