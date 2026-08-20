@@ -112,5 +112,14 @@
   "val_error_pass_match": "Passwords must match",
   "val_error_title_length": "Minimum length of the name is 3 characters",
   "val_error_price_valid": "Enter the correct price",
-  "val_error_img_valid": "Enter the correct Url of Image"
+  "val_error_img_valid": "Enter the correct Url of Image",
+
+  "page_description_home": "Discover the best online courses to learn new skills and advance your career.",
+  "page_description_courses": "Browse our full catalog of online courses in JavaScript, Node.js, and more.",
+  "page_description_add": "Add a new course to the course shop.",
+  "page_description_cart": "Review the courses in your cart and proceed to checkout.",
+  "page_description_orders": "View your past orders and order history.",
+  "page_description_auth": "Log in or register to access your account and start learning.",
+  "page_description_profile": "Manage your profile settings, name, and avatar.",
+  "page_description_404": "The page you are looking for could not be found."
 }

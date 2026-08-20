@@ -5,7 +5,6 @@ document.addEventListener("DOMContentLoaded", function () {
     function getCookie(lang) {
       const value = `; ${document.cookie}`;
       const parts = value.split(`; ${lang}=`); //hier wird "lang" ausgescneidet und das erste Element vor und nach "lang" werden gespeichert
-      console.log(parts);
       if (parts.length === 2) return parts.pop().split(";").shift(); //wird nur de oder en usw. zurückgegeben
     }
 

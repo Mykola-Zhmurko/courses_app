@@ -112,5 +112,14 @@
   "val_error_pass_match": "Passwörter müssen übereinstimmen",
   "val_error_title_length": "Mindestlänge des Namens beträgt 3 Zeichen",
   "val_error_price_valid": "Geben Sie einen korrekten Preis ein",
-  "val_error_img_valid": "Geben Sie eine korrekte Bild-URL ein"
+  "val_error_img_valid": "Geben Sie eine korrekte Bild-URL ein",
+
+  "page_description_home": "Entdecken Sie die besten Online-Kurse, um neue Fähigkeiten zu erlernen und Ihre Karriere voranzutreiben.",
+  "page_description_courses": "Durchsuchen Sie unseren vollständigen Katalog an Online-Kursen in JavaScript, Node.js und mehr.",
+  "page_description_add": "Fügen Sie einen neuen Kurs zum Kurs-Shop hinzu.",
+  "page_description_cart": "Überprüfen Sie die Kurse in Ihrem Warenkorb und gehen Sie zur Kasse.",
+  "page_description_orders": "Sehen Sie Ihre vergangenen Bestellungen und Bestellhistorie ein.",
+  "page_description_auth": "Melden Sie sich an oder registrieren Sie sich, um auf Ihr Konto zuzugreifen und mit dem Lernen zu beginnen.",
+  "page_description_profile": "Verwalten Sie Ihre Profileinstellungen, Ihren Namen und Ihr Avatar.",
+  "page_description_404": "Die Seite, die Sie suchen, konnte nicht gefunden werden."
 }

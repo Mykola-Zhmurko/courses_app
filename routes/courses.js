@@ -13,7 +13,11 @@ router.get("/", async (req, res) => {
   try{
     const courses = await Course.find();
     res.render("courses", {
-    title: req.i18n.courses_page_title,
+    settings: {
+      title: req.i18n.courses_page_title,
+      description: req.i18n.page_description_courses,
+      url: req.originalUrl,
+    },
     isCourses: true,
     userId: req.user ? req.user._id.toString() : null,
     courses,
@@ -37,7 +41,11 @@ router.get("/:id/edit", auth, async (req, res) => {
     }
 
     res.render("course-edit", {
-      title: `Edit the ${course.title}`,
+      settings: {
+        title: `Edit the ${course.title}`,
+        description: req.i18n.page_description_courses,
+        url: req.originalUrl,
+      },
       course,
     });
   }catch(e){
@@ -86,7 +94,12 @@ router.get("/:id", async (req, res) => {
   try{
     const course = await Course.findById(req.params.id);
     res.render("course", {
-      layout: "empty", 
+      layout: "empty",
+      settings: {
+        title: course.title,
+        description: req.i18n.page_description_courses,
+        url: req.originalUrl,
+      },
       course,
     });
   }catch(e){

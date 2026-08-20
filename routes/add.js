@@ -7,7 +7,11 @@ const router = Router();
 
 router.get("/", auth, (req, res) => {
   res.render("add", {
-    title: req.i18n.page_title_add,
+    settings: {
+      title: req.i18n.page_title_add,
+      description: req.i18n.page_description_add,
+      url: req.originalUrl,
+    },
     isAdd: true,
   });
 });
@@ -17,7 +21,11 @@ router.post("/", auth, courseValidators, async (req, res) => {
 
   if(!errors.isEmpty()){
     return res.status(422).render('add',{
-      title: "Add course",
+      settings: {
+        title: "Add course",
+        description: req.i18n.page_description_add,
+        url: req.originalUrl,
+      },
       isAdd: true,
       error: errors.array()[0].msg,
       data:{

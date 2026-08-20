@@ -26,7 +26,11 @@ router.get('/', auth, async (req, res)=>{
     const courses = mapCartItems(user.cart)
     
     res.render('card',{ 
-        title: req.i18n.page_title_cart,
+        settings: {
+            title: req.i18n.page_title_cart,
+            description: req.i18n.page_description_cart,
+            url: req.originalUrl,
+        },
         isCard: true,
         courses: courses,
         price: computePrice(courses)

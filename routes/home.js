@@ -1,12 +1,15 @@
-const {Router} = require('express')
-const langMiddleware = require('../middleware/lang')
-const router = Router()
+const { Router } = require("express");
+const router = Router();
 
-router.get('/', (req, res)=>{
-    res.render('index',{
-    title: 'Courses App',
-    isHome: true
-    })
-})
+router.get("/", (req, res) => {
+  res.render("index", {
+    settings: {
+      title: "Courses App",
+      description: req.i18n.page_description_home,
+      url: req.originalUrl,
+    },
+    isHome: true,
+  });
+});
 
-module.exports = router 
+module.exports = router;

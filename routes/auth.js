@@ -8,7 +8,11 @@ const {registerValidators} = require("../utils/validator")
 
 router.get("/login",async(req, res)=>{
     res.render("auth/login",{
-        title: "Authotrisation",
+        settings: {
+            title: "Authotrisation",
+            description: req.i18n.page_description_auth,
+            url: req.originalUrl,
+        },
         isLogin: true,
         loginError: req.flash('loginError'),
         registerError: req.flash('registerError')

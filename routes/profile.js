@@ -5,7 +5,11 @@ const router = Router()
 
 router.get('/', auth ,async (req, res)=>{
     res.render('profile',{
-        title: req.i18n.page_title_profile,
+        settings: {
+            title: req.i18n.page_title_profile,
+            description: req.i18n.page_description_profile,
+            url: req.originalUrl,
+        },
         isProfile: true,
         user: req.user.toObject()
     })
